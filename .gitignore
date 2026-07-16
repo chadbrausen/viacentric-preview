@@ -1,0 +1,8 @@
+# Internal strategy — not for the public repo
+ViaCentric-Redesign-Strategy.md
+
+# Large source renders (site uses the optimized *_web.jpg versions)
+visuals/*.png
+
+# Tooling cache
+.impeccable/
